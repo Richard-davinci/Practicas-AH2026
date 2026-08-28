@@ -1,16 +1,12 @@
-const nombre = 'Ricardo';
-console.log('Hola ' + nombre);
+const CareerManager = require('./CareerManager.js');
 
-const persona = {
-  nombre: 'Ricardo',
-  email: 'ricardo@example.com',
-  edad: 29,
-  mostrarEdad: function() {
-    console.log('Mi edad es:' + this.edad);
-  }
-};
-persona.edad = 30;
+const manager = new CareerManager();
+manager.addSubject({ id: 1, name: 'Programación', semester: 1, hours: 2});
+manager.addSubject({ id: 2, name: 'PWA', semester: 1, hours: 2});
+manager.addSubject({ id: 3, name: 'POO', semesterw: 1, hours: 2})
 
-console.log(persona.nombre);
-console.table(persona);
-persona.mostrarEdad()
+const materias = manager.getSubjects();
+console.table(materias);
+
+const materia = manager.getSubjectsById(2);
+console.log(materia);

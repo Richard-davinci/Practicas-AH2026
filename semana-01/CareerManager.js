@@ -24,13 +24,5 @@ class CareerManager {
     return subjects;
   }
 }
-const careerManager = new CareerManager();
-careerManager.addSubject({ id: 1, name: 'Programación', semester: 1, hours: 2});
-careerManager.addSubject({ id: 2, name: 'PWA', semester: 1, hours: 2});
-careerManager.addSubject({ id: 3, name: 'POO', semesterw: 1, hours: 2})
 
-const materias = careerManager.getSubjects();
-console.table(materias);
-
-const materia = careerManager.getSubjectsById(3);
-console.log(materia);
+module.exports = CareerManager;
